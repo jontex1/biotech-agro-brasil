@@ -43,39 +43,42 @@
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
+  /* Design: Modernismo Científico com Toque Agrário */
+  /* Cores: Verde profundo (#1B5E20) + Azul científico (#0D47A1) + Tons de terra */
+  
+  --primary: #0D47A1; /* Azul científico */
+  --primary-foreground: #FFFFFF;
+  --sidebar-primary: #0D47A1;
+  --sidebar-primary-foreground: #FFFFFF;
+  --chart-1: #1B5E20; /* Verde profundo */
+  --chart-2: #0D47A1; /* Azul */
+  --chart-3: #8B7355; /* Terra */
+  --chart-4: #2E7D32; /* Verde médio */
+  --chart-5: #1565C0; /* Azul médio */
   --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+  --background: #FFFFFF;
+  --foreground: #1B2631; /* Cinza escuro */
+  --card: #F8F9FA;
+  --card-foreground: #1B2631;
+  --popover: #FFFFFF;
+  --popover-foreground: #1B2631;
+  --secondary: #E8F5E9; /* Verde claro */
+  --secondary-foreground: #1B5E20;
+  --muted: #E0E0E0;
+  --muted-foreground: #616161;
+  --accent: #1B5E20; /* Verde profundo */
+  --accent-foreground: #FFFFFF;
+  --destructive: #D32F2F;
+  --destructive-foreground: #FFFFFF;
+  --border: #E0E0E0;
+  --input: #F5F5F5;
+  --ring: #0D47A1;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #1B2631;
+  --sidebar-accent: #E8F5E9;
+  --sidebar-accent-foreground: #1B5E20;
+  --sidebar-border: #E0E0E0;
+  --sidebar-ring: #0D47A1;
 }
 
 .dark {
@@ -119,6 +122,20 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+  }
+  h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+  }
+  p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
